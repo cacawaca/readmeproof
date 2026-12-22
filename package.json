@@ -1,0 +1,37 @@
+{
+  "name": "readmeproof",
+  "version": "0.1.0",
+  "description": "Checks that a README tells the truth: local links, heading anchors, npm scripts, JSON examples, file paths, CLI options and versions.",
+  "type": "module",
+  "bin": {
+    "readmeproof": "bin/readmeproof.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "readme",
+    "markdown",
+    "link-checker",
+    "docs",
+    "documentation",
+    "linter",
+    "cli",
+    "ci",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/readmeproof.git"
+  }
+}
